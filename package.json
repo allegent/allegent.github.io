@@ -1,0 +1,25 @@
+{
+  "name": "allegent.github.io",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "PagesCMS + RMD agent-driven CMS.",
+  "scripts": {
+		"dev": "gulp serve -f ./gulpfile.dev.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/allegent/allegent.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/allegent/allegent.github.io/issues"
+  },
+  "homepage": "https://github.com/allegent/allegent.github.io#readme",
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "gulp": "^5.0.1"
+  }
+}

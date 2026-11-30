@@ -1,0 +1,11 @@
+media: public/media
+content:
+  - label: App Content
+    name: app:content
+    type: file
+    path: src/app/app.content.json
+    fields:
+      - name: title
+        type: string
+      - name: body
+        type: rich-text
