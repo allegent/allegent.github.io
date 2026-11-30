@@ -1,7 +1,7 @@
 media: public/media
 content:
   - label: App Content
-    name: "app:content"
+    name: app_content
     type: file
     path: src/app/app.content.json
     fields:
