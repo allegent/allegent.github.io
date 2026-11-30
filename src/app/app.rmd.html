@@ -2,12 +2,30 @@
 <body>
     <template>
         <style>
-            
+            .app.view {
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            }
         </style>
-        <h1>Allegent CMS</h1>
+        <div class="app view">
+            <header class="view header">
+                <h1 class="header title"></h1>
+            </header>
+            <main class="view body"></main>
+            <footer class="view footer"></footer>
+        </div>
     </template>
-    <script>
+    <script type="module">
+        import { default as data } from './app.content.json' with { type: 'json' };
+        
+        const { title, body } = data;
         const { content } = document.querySelector('template');
+        const { children: { [1]: view } } = content;
+        const { children: { [0]: header, [1]: _body } } = view;
+        const { children: { [0]: _title } } = header;
+        
+        console.log(`@APP#data`, data, _title);
+        _title.innerHTML = title;
+        _body.innerHTML = body;
         frameElement.replaceWith(content);
     </script>
 </body>
